@@ -1,0 +1,8 @@
+{
+  "name": "GoalMuse: AI Goal Companion",
+  "description": "A sophisticated AI-powered vision board and goal companion that helps you visualize, plan, and synergize your life ambitions through intelligent task analysis and progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
